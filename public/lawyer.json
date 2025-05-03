@@ -1,0 +1,134 @@
+[
+  {
+    "id": "A001",
+    "lawyer_name": " Shafiq Ahmed",
+    "experience": "Property Law",
+    "experience_time": "12+ years Experience",
+    "available_days": ["Sunday", "Tuesday", "Thursday"],
+    "fee": 5000,
+    "image": "https://media.istockphoto.com/id/104821116/photo/smiling-lawyer-sitting-at-desk-in-office.jpg?s=612x612&w=0&k=20&c=lgsv21HGQYmtXBusPC3TB22OEEjH7xKflQVjliJ1OmQ=",
+    "status": "Available",
+    "bd_license_no": "BD-1001"
+  },
+  {
+    "id": "A002",
+    "lawyer_name": " Sabrina Karim",
+    "experience": "Family Law",
+    "experience_time": "8+ years Experience",
+    "available_days": ["Monday", "Wednesday"],
+    "fee": 3000,
+    "image": "https://thumbs.dreamstime.com/b/lawyer-office-law-book-dossier-young-female-working-her-typical-file-31285661.jpg",
+    "status": "Available",
+    "bd_license_no": "BD-1002"
+  },
+  {
+    "id": "A003",
+    "lawyer_name": " Rafiqul Islam",
+    "experience": "Criminal Law",
+    "experience_time": "15+ years Experience",
+    "available_days": ["Saturday", "Monday", "Thursday"],
+    "fee": 7000,
+    "image": "https://static.vecteezy.com/system/resources/thumbnails/032/411/190/small_2x/a-male-lawyer-stands-confidently-in-the-courtroom-a-portrait-capturing-his-professionalism-and-dedication-to-the-law-generative-ai-photo.jpg",
+    "status": "Available",
+    "bd_license_no": "BD-1003"
+  },
+  {
+    "id": "A004",
+    "lawyer_name": " Tanvir Mahmud",
+    "experience": "Inheritance Law",
+    "experience_time": "10+ years Experience",
+    "available_days": ["Sunday", "Tuesday"],
+    "fee": 4000,
+    "image": "https://media.istockphoto.com/id/1366937503/photo/shot-of-a-young-businessman-walking-to-work-with-his-colleagues.jpg?s=612x612&w=0&k=20&c=NWJul58fABY5UnGXx9qvdBtUqJpwJ8YsgQIHOfoe00Y=",
+    "status": "Available",
+    "bd_license_no": "BD-1004"
+  },
+  {
+    "id": "A005",
+    "lawyer_name": " Rubina Sultana",
+    "experience": "Labor Law",
+    "experience_time": "9+ years Experience",
+    "available_days": ["Monday", "Wednesday", "Friday"],
+    "fee": 3500,
+    "image": "https://www.workitdaily.com/media-library/law-student-has-the-skills-needed-to-become-a-successful-lawyer.jpg?id=22661511&width=1200&height=800&quality=85&coordinates=2%2C0%2C2%2C0",
+    "status": "Available",
+    "bd_license_no": "BD-1005"
+  },
+  {
+    "id": "A006",
+    "lawyer_name": " Mehedi Hassan",
+    "experience": "Cyber Law",
+    "experience_time": "6+ years Experience",
+    "available_days": ["Sunday", "Tuesday", "Thursday"],
+    "fee": 6000,
+    "image": "https://t4.ftcdn.net/jpg/02/95/96/79/360_F_295967926_T2nUnmhQc00dwwp3KsvJSPHMP2xhekry.jpg",
+    "status": "Available",
+    "bd_license_no": "BD-1006"
+  },
+  {
+    "id": "A007",
+    "lawyer_name": " Nazmul Huda",
+    "experience": "Custody & Child Law",
+    "experience_time": "11+ years Experience",
+    "available_days": ["Saturday", "Monday", "Wednesday"],
+    "fee": 8000,
+    "image": "https://st2.depositphotos.com/4431055/11856/i/450/depositphotos_118568872-stock-photo-handsome-caucasian-lawyer.jpg",
+    "status": "Available",
+    "bd_license_no": "BD-1007"
+  },
+  {
+    "id": "A008",
+    "lawyer_name": " Liyana Chowdhury",
+    "experience": "Contract Law",
+    "experience_time": "7+ years Experience",
+    "available_days": ["Tuesday", "Thursday"],
+    "fee": 4500,
+    "image": "https://media.gettyimages.com/id/514236016/photo/successful-business-woman-or-lawyer.jpg?s=612x612&w=gi&k=20&c=iIqIgg2NUBAtnyMv41pRUPRlgHEsYuSH1kaw54s81iA=",
+    "status": "Available",
+    "bd_license_no": "BD-1008"
+  },
+  {
+    "id": "A009",
+    "lawyer_name": " Arman Ali",
+    "experience": "Immigration Law",
+    "experience_time": "9+ years Experience",
+    "available_days": ["Monday", "Thursday", "Friday"],
+    "fee": 5000,
+    "image": "https://cdn.risingbd.com/media/imgAll/2022February/en/Lawyer-2203031551.jpg",
+    "status": "Available",
+    "bd_license_no": "BD-1009"
+  },
+  {
+    "id": "A010",
+    "lawyer_name": " Sumaiya Rahman",
+    "experience": "Business Law",
+    "experience_time": "5+ years Experience",
+    "available_days": ["Sunday", "Tuesday"],
+    "fee": 3200,
+    "image": "https://legaladvice.com.sg/wp-content/uploads/2024/04/nurul-nabilah.jpg",
+    "status": "Available",
+    "bd_license_no": "BD-1010"
+  },
+  {
+    "id": "A011",
+    "lawyer_name": " Sadia Alam",
+    "experience": "Land Registration",
+    "experience_time": "13+ years Experience",
+    "available_days": ["Wednesday", "Saturday", "Sunday"],
+    "fee": 5500,
+    "image": "https://www.shutterstock.com/image-photo/cinematic-court-law-trial-portrait-260nw-2056414439.jpg",
+    "status": "Available",
+    "bd_license_no": "BD-1011"
+  },
+  {
+    "id": "A012",
+    "lawyer_name": " Tania Hossain",
+    "experience": "Consumer Rights Law",
+    "experience_time": "6+ years Experience",
+    "available_days": ["Monday", "Wednesday"],
+    "fee": 2500,
+    "image": "https://www.accessprobono.ca/sites/default/files/styles/carousel_700x530/public/2020-08/img-about-lawyer.jpg?itok=96S9IFeS",
+    "status": "Available",
+    "bd_license_no": "BD-1012"
+  }
+]

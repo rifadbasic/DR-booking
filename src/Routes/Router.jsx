@@ -1,0 +1,44 @@
+import { createBrowserRouter } from "react-router";
+import Blogs from "../component/Blogs/Blogs";
+import Bookings from "../component/Bookings/Bookings";
+import Contact from "../component/Contact/Contact";
+import Header from "../component/Header/Header";
+import MainLayouts from "../Layouts/MainLayouts";
+import LawyerDetails from "../component/Lawyer/LawyerDetails";
+
+
+const router = createBrowserRouter([
+    {
+      path: "/",
+      Component: MainLayouts,
+      errorElement: <h1>404</h1>,
+      children: [
+        {
+          path: "/home",
+          element: <Header></Header>,
+          hydrateFallbackElement: <span className="loading loading-bars loading-xs"></span>,
+          loader: () => fetch('../lawyer.json'),
+        },
+        {
+          path: "/blogs",
+          Component: Blogs,
+        },
+        {
+          path: "/bookings",
+          Component: Bookings,
+        },
+        {
+          path: "/contact",
+          Component: Contact,
+        },
+        {
+          path: "/lawyer-details/:id",
+          hydrateFallbackElement: <span className="loading loading-bars loading-xs"></span>,
+          loader: () => fetch('../lawyer.json'),
+          Component: LawyerDetails,
+        }
+      ]
+    },
+  ]);
+
+  export default router
