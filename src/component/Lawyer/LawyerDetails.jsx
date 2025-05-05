@@ -46,10 +46,7 @@ const LawyerDetails = () => {
         
     }
         
-
-
-
-      
+     
 
     return (
         <div className='py-12 items-center justify-center text-center'>

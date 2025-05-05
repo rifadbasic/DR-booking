@@ -21,6 +21,8 @@ const router = createBrowserRouter([
         },
         {
           path: "/blogs",
+          hydrateFallbackElement: <div className="w-full items-center justify-center text-center mt-[400px]"><span className="loading loading-bars loading-xs"></span></div>,
+          loader: () => fetch('../blog.json'),
           Component: Blogs,
         },
         {

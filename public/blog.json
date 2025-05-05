@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "question": "What is React Router and why is it used?",
+    "answer": "React Router is a standard library for routing in React. It enables navigation among views of various components in a React application, allowing single-page applications to mimic multi-page functionality without full page reloads.",
+    "date": "2025-05-01"
+  },
+  {
+    "id": 2,
+    "question": "How does React Router differ from traditional routing?",
+    "answer": "Traditional routing involves page reloads and server requests, while React Router handles navigation on the client side using JavaScript, making transitions between views smoother and faster.",
+    "date": "2025-05-02"
+  },
+  {
+    "id": 3,
+    "question": "What are the main components of React Router?",
+    "answer": "The main components are `BrowserRouter`, `Routes`, `Route`, `Link`, and `useNavigate`. These work together to define routes, link between pages, and control navigation.",
+    "date": "2025-05-03"
+  },
+  {
+    "id": 4,
+    "question": "How do you protect routes in React Router?",
+    "answer": "You can protect routes using wrapper components that check for authentication. If the user isn't authenticated, redirect them using the `Navigate` component.",
+    "date": "2025-05-04"
+  },
+  {
+    "id": 5,
+    "question": "What's the difference between useNavigate and useHistory?",
+    "answer": "`useNavigate` is used in React Router v6 and replaces the older `useHistory` hook from v5. Both are used to programmatically navigate, but `useNavigate` uses a simpler and more consistent API.",
+    "date": "2025-05-05"
+  },
+  {
+    "id": 6,
+    "question": "Can React Router be used in a mobile app?",
+    "answer": "React Router is mainly for web apps. For mobile, React Native uses a different routing system like `React Navigation`, which is optimized for native mobile performance and behavior.",
+    "date": "2025-05-05"
+  }
+]

@@ -46,7 +46,7 @@ const Bookings = () => {
             <h1 className='text-3xl font-bold mb-1'>My Today Appointments</h1>
             <p className='mb-8 mx-auto'>Our platform connects you with verified, experienced Lawyers across various specialties — all at your convenience.</p>
 
-            <div className='mb-8 items-center justify-center p-8 mx-auto border-2 rounded-xl border-base-300'>
+            <div>
                 {
                     displayLawyer.length > 0 && <Barchart displayLawyer={displayLawyer}></Barchart>
                 }
