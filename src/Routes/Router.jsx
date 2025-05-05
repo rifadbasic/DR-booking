@@ -16,7 +16,7 @@ const router = createBrowserRouter([
         {
           path: "/home",
           element: <Header></Header>,
-          hydrateFallbackElement: <span className="loading loading-bars loading-xs"></span>,
+          hydrateFallbackElement: <div className="w-full items-center justify-center text-center mt-[400px]"><span className="loading loading-bars loading-xs"></span></div>,
           loader: () => fetch('../lawyer.json'),
         },
         {
@@ -33,10 +33,12 @@ const router = createBrowserRouter([
         },
         {
           path: "/lawyer-details/:id",
-          hydrateFallbackElement: <span className="loading loading-bars loading-xs"></span>,
+          hydrateFallbackElement: <div className="w-full items-center justify-center text-center mt-[400px]"><span className="loading loading-bars loading-xs"></span></div>,
           loader: () => fetch('../lawyer.json'),
           Component: LawyerDetails,
-        }
+          
+        },
+        
       ]
     },
   ]);
