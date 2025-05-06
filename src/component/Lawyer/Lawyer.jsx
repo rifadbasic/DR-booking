@@ -19,7 +19,7 @@ const Lawyer = ({lawyer}) => {
                     </div>
                     <div className='mb-1'>
                         <h3 className='font-bold text-2xl mb-1 text-base-400'>{lawyer_name}</h3>
-                        <p className='mb-1 text-gray-400 text-xl'>{experience}</p>
+                        <p className='mb-1 text-gray-400 text-xl border-b-2 pb-2 border-gray-300 border-dashed'>{experience}</p>
                         <div className='text-gray-400 flex items-center'><BsRCircle className='mr-1'></BsRCircle> License No: {bd_license_no}</div>
                     </div>
                     

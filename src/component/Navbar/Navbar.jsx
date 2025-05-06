@@ -1,6 +1,5 @@
 import React from 'react';
 import { NavLink } from 'react-router';
-// import Header from './../Header/Header';
 
 const Navbar = () => {
     return (
@@ -32,7 +31,7 @@ const Navbar = () => {
                     </ul>
                     </div>
                     <div className='flex items-center'>
-                        <img className='w-8' src="/src/assets/image/logo.png" alt="" />
+                        <img className='w-8' src="../src/assets/image/logo.png" alt="" />
                         <h3 className='text-xl font-bold'>Law.BD</h3>
                     </div>
                 </div>

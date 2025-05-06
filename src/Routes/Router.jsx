@@ -5,16 +5,18 @@ import Contact from "../component/Contact/Contact";
 import Header from "../component/Header/Header";
 import MainLayouts from "../Layouts/MainLayouts";
 import LawyerDetails from "../component/Lawyer/LawyerDetails";
+import Error from "../component/ErrorPage/Error";
 
 
 const router = createBrowserRouter([
     {
       path: "/",
       Component: MainLayouts,
-      errorElement: <h1>404</h1>,
+      errorElement: <Error></Error>,
       children: [
         {
           path: "/home",
+          index: true,
           element: <Header></Header>,
           hydrateFallbackElement: <div className="w-full items-center justify-center text-center mt-[400px]"><span className="loading loading-bars loading-xs"></span></div>,
           loader: () => fetch('../lawyer.json'),
@@ -27,6 +29,7 @@ const router = createBrowserRouter([
         },
         {
           path: "/bookings",
+          hydrateFallbackElement: <div className="w-full items-center justify-center text-center mt-[400px]"><span className="loading loading-bars loading-xs"></span></div>,
           Component: Bookings,
         },
         {
